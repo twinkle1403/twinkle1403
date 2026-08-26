@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Twinkle 👋</h1>
 
-<!--
-**twinkle1403/twinkle1403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>B.Tech IT Student • Python • AI/ML • Remote Sensing 🛰️</b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  I'm passionate about building practical projects, exploring new technologies,
+  and turning ideas into meaningful solutions.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  🌱 Learning • 💻 Building • 🚀 Exploring
+</p>
